@@ -13,4 +13,11 @@ export const projects: Project[] = [
       "A 3D BIM viewer that loads IFC building models and overlays live sensor data, flagging warnings and critical alerts in real time.",
     href: "https://digital-twins.s4toruu.workers.dev/",
   },
+  {
+    name: "Zynola",
+    description:
+      "A turn-based browser game about collecting animals from all eras, with Discord sign-in.",
+    href: "https://zynola.s4toruu.workers.dev/",
+    inDevelopment: true,
+  },
 ];

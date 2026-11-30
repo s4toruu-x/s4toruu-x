@@ -2,6 +2,7 @@ export type Project = {
   name: string;
   description: string;
   href: string;
+  inDevelopment?: boolean;
 };
 
 export type Tech = {

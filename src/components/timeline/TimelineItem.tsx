@@ -17,6 +17,11 @@ const TimelineItem: FC<Props> = ({ project }) => {
       >
         <h3 className="inline-flex items-center gap-1.5 text-lg font-semibold tracking-tight transition group-hover:text-cyan-300">
           {project.name}
+          {project.inDevelopment && (
+            <span className="text-sm font-normal text-white/40">
+              (In Development)
+            </span>
+          )}
           <svg
             viewBox="0 0 24 24"
             className="h-4 w-4 fill-none stroke-white/30 transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:stroke-cyan-300"
